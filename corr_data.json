@@ -1,0 +1,163 @@
+{
+  "corr_matrix": {
+    "Unit Price": {
+      "Unit Price": 1.0,
+      "Quantity": 0.02,
+      "Tax 5%": 0.634,
+      "Total": 0.634,
+      "COGS": 0.634,
+      "Gross Income": 0.634,
+      "Rating": -0.022
+    },
+    "Quantity": {
+      "Unit Price": 0.02,
+      "Quantity": 1.0,
+      "Tax 5%": 0.651,
+      "Total": 0.651,
+      "COGS": 0.651,
+      "Gross Income": 0.651,
+      "Rating": 0.012
+    },
+    "Tax 5%": {
+      "Unit Price": 0.634,
+      "Quantity": 0.651,
+      "Tax 5%": 1.0,
+      "Total": 1.0,
+      "COGS": 1.0,
+      "Gross Income": 1.0,
+      "Rating": -0.04
+    },
+    "Total": {
+      "Unit Price": 0.634,
+      "Quantity": 0.651,
+      "Tax 5%": 1.0,
+      "Total": 1.0,
+      "COGS": 1.0,
+      "Gross Income": 1.0,
+      "Rating": -0.04
+    },
+    "COGS": {
+      "Unit Price": 0.634,
+      "Quantity": 0.651,
+      "Tax 5%": 1.0,
+      "Total": 1.0,
+      "COGS": 1.0,
+      "Gross Income": 1.0,
+      "Rating": -0.04
+    },
+    "Gross Income": {
+      "Unit Price": 0.634,
+      "Quantity": 0.651,
+      "Tax 5%": 1.0,
+      "Total": 1.0,
+      "COGS": 1.0,
+      "Gross Income": 1.0,
+      "Rating": -0.04
+    },
+    "Rating": {
+      "Unit Price": -0.022,
+      "Quantity": 0.012,
+      "Tax 5%": -0.04,
+      "Total": -0.04,
+      "COGS": -0.04,
+      "Gross Income": -0.04,
+      "Rating": 1.0
+    }
+  },
+  "top_pairs": [
+    {
+      "col1": "Tax 5%",
+      "col2": "Total",
+      "r": 1.0
+    },
+    {
+      "col1": "Tax 5%",
+      "col2": "COGS",
+      "r": 1.0
+    },
+    {
+      "col1": "Tax 5%",
+      "col2": "Gross Income",
+      "r": 1.0
+    },
+    {
+      "col1": "Total",
+      "col2": "COGS",
+      "r": 1.0
+    },
+    {
+      "col1": "Total",
+      "col2": "Gross Income",
+      "r": 1.0
+    },
+    {
+      "col1": "COGS",
+      "col2": "Gross Income",
+      "r": 1.0
+    },
+    {
+      "col1": "Quantity",
+      "col2": "Tax 5%",
+      "r": 0.651
+    },
+    {
+      "col1": "Quantity",
+      "col2": "Total",
+      "r": 0.651
+    },
+    {
+      "col1": "Quantity",
+      "col2": "COGS",
+      "r": 0.651
+    },
+    {
+      "col1": "Quantity",
+      "col2": "Gross Income",
+      "r": 0.651
+    }
+  ],
+  "scatter_charts": [
+    {
+      "title": "Unit Price vs Total Revenue",
+      "img": "corr_scatter_unit_price_vs_total_revenue.png",
+      "r": 0.634,
+      "x": "Unit price",
+      "y": "Total"
+    },
+    {
+      "title": "Quantity vs Total Revenue",
+      "img": "corr_scatter_quantity_vs_total_revenue.png",
+      "r": 0.651,
+      "x": "Quantity",
+      "y": "Total"
+    },
+    {
+      "title": "Unit Price vs Gross Income",
+      "img": "corr_scatter_unit_price_vs_gross_income.png",
+      "r": 0.634,
+      "x": "Unit price",
+      "y": "gross income"
+    },
+    {
+      "title": "Customer Rating vs Total Revenue",
+      "img": "corr_scatter_customer_rating_vs_total_revenue.png",
+      "r": -0.04,
+      "x": "Rating",
+      "y": "Total"
+    },
+    {
+      "title": "COGS vs Total Revenue",
+      "img": "corr_scatter_cogs_vs_total_revenue.png",
+      "r": 1.0,
+      "x": "cogs",
+      "y": "Total"
+    },
+    {
+      "title": "Quantity vs Gross Income",
+      "img": "corr_scatter_quantity_vs_gross_income.png",
+      "r": 0.651,
+      "x": "Quantity",
+      "y": "gross income"
+    }
+  ]
+}

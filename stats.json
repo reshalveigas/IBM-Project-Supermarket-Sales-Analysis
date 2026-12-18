@@ -1,0 +1,110 @@
+{
+  "kpis": {
+    "total_revenue": 419149.34,
+    "total_tax": 20854.08,
+    "avg_transaction": 419.15,
+    "avg_rating": 7.42,
+    "total_qty": 7485,
+    "num_customers": 471
+  },
+  "data_quality": {
+    "original_rows": 1000,
+    "cleaned_rows": 1000,
+    "missing_after_clean": 194
+  },
+  "summary": {
+    "Unit price": {
+      "count": 1000.0,
+      "mean": 55.67,
+      "std": 26.49,
+      "min": 10.08,
+      "25%": 32.88,
+      "50%": 55.23,
+      "75%": 77.94,
+      "max": 99.96
+    },
+    "Quantity": {
+      "count": 1000.0,
+      "mean": 7.48,
+      "std": 4.52,
+      "min": 1.0,
+      "25%": 4.0,
+      "50%": 7.0,
+      "75%": 11.0,
+      "max": 20.0
+    },
+    "Tax 5%": {
+      "count": 1000.0,
+      "mean": 20.85,
+      "std": 17.33,
+      "min": 0.51,
+      "25%": 7.56,
+      "50%": 15.78,
+      "75%": 30.21,
+      "max": 87.5
+    },
+    "Total": {
+      "count": 1000.0,
+      "mean": 419.15,
+      "std": 347.82,
+      "min": 10.17,
+      "25%": 152.74,
+      "50%": 317.7,
+      "75%": 605.22,
+      "max": 1749.96
+    },
+    "gross income": {
+      "count": 1000.0,
+      "mean": 111.37,
+      "std": 149.21,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 63.65,
+      "75%": 161.02,
+      "max": 874.98
+    },
+    "Rating": {
+      "count": 806.0,
+      "mean": 7.42,
+      "std": 1.66,
+      "min": 4.0,
+      "25%": 6.12,
+      "50%": 7.32,
+      "75%": 8.8,
+      "max": 10.0
+    }
+  },
+  "top_product_revenue": {
+    "Health and beauty": 116791.48,
+    "Sports and travel": 94644.49,
+    "Fashion accessories": 76774.45
+  },
+  "branch_revenue": {
+    "A": 98008.14,
+    "B": 129573.49,
+    "C": 116756.73
+  },
+  "payment_counts": {
+    "Ewallet": 338,
+    "Cash": 334,
+    "Credit card": 307
+  },
+  "avg_rating_by_product": {
+    "Home and lifestyle": 7.649823529411765,
+    "Food and beverages": 7.59918918918919,
+    "Health and beauty": 7.421533018867924,
+    "Sports and travel": 7.393575268817204,
+    "Electronic accessories": 7.310540540540541,
+    "Fashion accessories": 7.246513157894737
+  },
+  "charts": [
+    "chart_revenue_product.png",
+    "chart_monthly_revenue.png",
+    "chart_branch_pie.png",
+    "chart_payment.png",
+    "chart_rating_product.png",
+    "chart_gender_type.png",
+    "chart_heatmap.png",
+    "chart_city_qty.png"
+  ]
+}
